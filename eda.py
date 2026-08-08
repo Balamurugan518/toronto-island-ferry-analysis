@@ -10,7 +10,7 @@ print("====================================")
 # 1. LOAD DATA
 # ------------------------------------------------
 
-df = pd.read_csv("Data/Toronto Island Ferry Tickets.csv")
+df = pd.read_csv("Toronto Island Ferry Tickets.csv")
 
 print("\nDataset loaded successfully!")
 print("Rows:", df.shape[0])
