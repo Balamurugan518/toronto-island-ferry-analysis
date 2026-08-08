@@ -312,3 +312,22 @@ print("6. cleaned_ferry_data.csv")
 print("\nFinal important finding:")
 print("Busiest hours:")
 print(hourly.head(5))
+
+import streamlit as st
+
+st.title("🚢 Toronto Island Ferry Ticket Analysis")
+
+st.write("Exploratory data analysis of Toronto Island Ferry ticket activity using Python, Pandas and Matplotlib.")
+
+st.subheader("Key Findings")
+st.write("• Weekend activity is higher than weekday activity.")
+st.write("• The busiest period is around midday, especially 11 AM to 3 PM.")
+st.write("• Sales and redemptions have a strong positive relationship.")
+
+st.subheader("Analysis Visualizations")
+
+st.image("Outputs/activity_by_day.png", caption="Average Ferry Activity by Day")
+st.image("Outputs/activity_by_hour.png", caption="Average Ferry Activity by Hour")
+st.image("Outputs/sales_by_hour.png", caption="Average Sales by Hour")
+st.image("Outputs/redemptions_by_hour.png", caption="Average Redemptions by Hour")
+st.image("Outputs/sales_vs_redemptions.png", caption="Sales vs Redemptions")
